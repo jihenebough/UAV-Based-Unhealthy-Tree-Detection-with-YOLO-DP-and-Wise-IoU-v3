@@ -1,0 +1,13 @@
+.venv/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.bak
+*.cache
+*.pt
+*.zip
+datasets/
+runs/
+.env
+events.out.tfevents*

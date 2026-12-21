@@ -1,0 +1,9 @@
+path: C:/Users/bough/YOLO_DP_WiseIoU/datasets/PDT/PDT dataset/PDT dataset/LL/YOLO_txt
+
+train: train/images
+val: val/images
+test: test/images
+
+nc: 1
+
+names: ['unhealthy']
