@@ -685,3 +685,51 @@ All credit for the original architectures, algorithms and datasets belongs to th
 ---
 
 *Academic research project focused on experimental evaluation and reproducibility in computer vision.*
+
+## Visual Experimental Results
+
+### CIoU — Training Curves
+
+![CIoU Training](results/CIoU/results.png)
+
+### Wise-IoU v3 — Training Curves
+
+![Wise-IoU Training](results/WiseIoU/results.png)
+
+### Precision-Recall Comparison
+
+| CIoU | Wise-IoU v3 |
+|---|---|
+| ![CIoU](results/CIoU/PR_curve.png) | ![Wise-IoU](results/WiseIoU/PR_curve.png) |
+
+### Confusion Matrices
+
+| CIoU | Wise-IoU v3 |
+|---|---|
+| ![CIoU](results/CIoU/confusion_matrix.png) | ![Wise-IoU](results/WiseIoU/confusion_matrix.png) |
+
+### Performance by Object Size
+
+![Object Size Comparison](results/comparison/comparison_sizes.png)
+
+
+## Qualitative Detection Results
+
+### PDT Dataset — Ground Truth
+
+![PDT Dataset](assets/ground_truth.jpg)
+
+### YOLO-DP with CIoU
+
+![CIoU Predictions](assets/ciou_predictions.jpg)
+
+### YOLO-DP with Wise-IoU v3
+
+![Wise-IoU Predictions](assets/wiou_predictions.jpg)
+
+### Visual Comparison
+
+| CIoU | Wise-IoU v3 |
+|---|---|
+| ![Baseline](assets/ciou_predictions.jpg) | ![Proposed](assets/wiou_predictions.jpg) |
+
